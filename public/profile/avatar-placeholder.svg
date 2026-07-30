@@ -1,0 +1,8 @@
+<!-- Replace with your actual profile photo (avatar-placeholder.svg) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#131316"/>
+  <rect x="120" y="100" width="160" height="160" rx="80" fill="#1e1e24"/>
+  <rect x="80" y="300" width="240" height="20" rx="4" fill="#1e1e24"/>
+  <rect x="100" y="340" width="200" height="12" rx="4" fill="#1a1a1f"/>
+  <text x="200" y="420" text-anchor="middle" fill="#4f7fff" font-family="system-ui,sans-serif" font-size="12">Profile Photo</text>
+</svg>
